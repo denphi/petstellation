@@ -1,0 +1,1 @@
+const s={waves:[],rings:[],sun:{x:0,y:0,z:0,share:0},flower:{x:0,z:0,down:0},lift:0,whale:{x:0,y:0,z:0,share:0},gust:0};function h(o,t,a,n=1){const{sun:e}=s;e.x=o,e.y=t,e.z=a,e.share=n}function l(o,t,a){const{flower:n}=s;n.x=o,n.z=t,n.down=a}function r(){s.waves.length=s.rings.length=0,s.sun.share=s.flower.down=s.lift=s.whale.share=s.gust=0}export{l as b,r as l,h as s,s as t};
