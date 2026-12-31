@@ -1,6 +1,6 @@
 # Pawstellation
 
-A 3D game for children about cosmic pets. Choose your first pet, explore ten planets, make friends with 40 magical pets and calm the giants of the planets.
+A 3D game for children about cosmic pets. Choose your first pet, explore ten planets, make friends with 40 magical pets and calm the giants of the planets. Tomate, an angel dog, shows you the way.
 
 This repository holds the finished game, ready to play. It needs no account and no server: your game is saved in your own browser.
 
